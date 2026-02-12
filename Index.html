@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Ovi 💖</title><style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ff4e8b, #a64bf4);
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  background: rgba(0,0,0,0.2);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  margin: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#yesBtn {
+  background: #ff6b81;
+  color: white;
+}
+
+#noBtn {
+  background: #ff4757;
+  color: white;
+  position: relative;
+}
+</style></head><body><div class="container">
+  <h1>Ovi, will you be my Valentine? 💘</h1>
+  <button id="yesBtn" onclick="yesClicked()">Yes 💖</button>
+  <button id="noBtn" onmouseover="moveNo()">No 😢</button>
+</div><script>
+function yesClicked() {
+  document.body.innerHTML = "<h1>Yayyyy Ovi!!! I Love You So Much ❤️🥰</h1>";
+}
+
+function moveNo() {
+  const noBtn = document.getElementById("noBtn");
+  const x = Math.random() * window.innerWidth - 100;
+  const y = Math.random() * window.innerHeight - 50;
+
+  noBtn.style.position = "absolute";
+  noBtn.style.left = x + "px";
+  noBtn.style.top = y + "px";
+}
+</script></body>
+</html>
